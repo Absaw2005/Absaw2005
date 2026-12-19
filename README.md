@@ -17,13 +17,21 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img alt="Python, TensorFlow and OpenCV" src="https://skillicons.dev/icons?i=python,tensorflow,opencv" />
-  <img alt="NumPy" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" />
-  <img alt="pandas" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" />
+  <img width="36" alt="Python" src="https://skillicons.dev/icons?i=python" />
+  <img width="36" alt="TensorFlow" src="https://skillicons.dev/icons?i=tensorflow" />
+  <img width="36" alt="OpenCV" src="https://skillicons.dev/icons?i=opencv" />
+  <img width="36" alt="NumPy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" />
+  <img width="36" alt="pandas" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" />
+  <img width="36" alt="Git" src="https://skillicons.dev/icons?i=git" />
+  <img width="36" alt="GitHub" src="https://skillicons.dev/icons?i=github" />
   <br />
-  <img alt="Kotlin, Android Studio and Firebase" src="https://skillicons.dev/icons?i=kotlin,androidstudio,firebase" />
-  <br />
-  <img alt="HTML, CSS, JavaScript, Git, GitHub and VS Code" src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
+  <img width="36" alt="Kotlin" src="https://skillicons.dev/icons?i=kotlin" />
+  <img width="36" alt="Android Studio" src="https://skillicons.dev/icons?i=androidstudio" />
+  <img width="36" alt="Firebase" src="https://skillicons.dev/icons?i=firebase" />
+  <img width="36" alt="HTML" src="https://skillicons.dev/icons?i=html" />
+  <img width="36" alt="CSS" src="https://skillicons.dev/icons?i=css" />
+  <img width="36" alt="JavaScript" src="https://skillicons.dev/icons?i=js" />
+  <img width="36" alt="VS Code" src="https://skillicons.dev/icons?i=vscode" />
 </p>
 
 ## 🚀 Featured Projects
@@ -36,12 +44,6 @@
 | 🌧️ [Rainfall Prediction](https://github.com/Absaw2005/Rainfall_Prediction_Model) | Uses machine learning to predict rainfall. |
 | 💻 [Laptop Price Prediction](https://github.com/Absaw2005/Laptop_price_prediction_model) | Estimates laptop prices from hardware specifications. |
 | 🌍 [GHG Emission Prediction](https://github.com/Absaw2005/GHG_emission_prediction) | Models greenhouse gas emissions. |
-
-## 📈 GitHub Activity
-
-<p align="center">
-  <img alt="Abhay's recent GitHub contributions" src="https://github-readme-activity-graph.vercel.app/graph?username=Absaw2005&theme=tokyo-night&hide_border=true" width="100%" />
-</p>
 
 ---
 
