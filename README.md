@@ -17,7 +17,13 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img alt="Python, TensorFlow, OpenCV, HTML, CSS, JavaScript, Git, GitHub and VS Code" src="https://skillicons.dev/icons?i=python,tensorflow,opencv,html,css,js,git,github,vscode&perline=9" />
+  <img alt="Python, TensorFlow and OpenCV" src="https://skillicons.dev/icons?i=python,tensorflow,opencv" />
+  <img alt="NumPy" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" />
+  <img alt="pandas" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" />
+  <br />
+  <img alt="Kotlin, Android Studio and Firebase" src="https://skillicons.dev/icons?i=kotlin,androidstudio,firebase" />
+  <br />
+  <img alt="HTML, CSS, JavaScript, Git, GitHub and VS Code" src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
 </p>
 
 ## 🚀 Featured Projects
